@@ -1,0 +1,17 @@
+.block{
+    display: inline-block;
+}
+
+#outercontainer{
+    border: 3px solid ;
+    padding: 10px;
+}
+
+#block{
+    margin-right:10px;
+}
+
+#img{
+    width: 90px;
+    height: 30px;
+}
